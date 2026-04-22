@@ -1,0 +1,3 @@
+# Python >= 3.9 required
+# All tasks in this repository use the Python standard library only.
+# No third-party packages are needed to run the core agent scaffolding.
